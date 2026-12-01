@@ -6,11 +6,6 @@ content:
     type: collection
     path: content/posts
     format: yaml-frontmatter
-    view:
-      primary: title
-      fields: [title, date, draft]
-      sort: date
-      order: desc
     fields:
       - name: title
         label: Title
@@ -32,7 +27,8 @@ content:
     path: content/about.md
     fields:
       - name: title
+        label: Title
         type: string
       - name: body
+        label: Content
         type: rich-text
-
