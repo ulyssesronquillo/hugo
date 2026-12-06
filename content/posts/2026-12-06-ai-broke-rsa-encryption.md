@@ -1,5 +1,5 @@
 ---
-title: ai broke rsa encryption
+title: ai and rsa encryption
 date: 2026-12-06
 draft: false
 ---
