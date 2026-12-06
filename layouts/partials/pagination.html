@@ -1,8 +1,4 @@
 {{- $paginator := . -}}
-#{{- $paginator := .Paginator -}}
-
-{{- $current := $paginator.PageNumber -}}
-{{- $total := $paginator.TotalPages -}}
 
 {{- if gt $total 1 }}
 <nav class="uly-pagination" aria-label="Pagination">
