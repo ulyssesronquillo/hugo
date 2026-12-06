@@ -39,3 +39,43 @@ a:hover {
     text-underline-offset: 3px;
 }
 
+
+/* Compact numbered pagination */
+.uly-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin: 35px 0;
+    flex-wrap: wrap;
+}
+
+.uly-pagination .page-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 9px;
+    border-radius: 5px;
+    color: #8AB4F8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.uly-pagination .page-link:hover {
+    background: #30363d;
+    color: #B3D1FF;
+}
+
+.uly-pagination .page-link.active {
+    background: #8AB4F8;
+    color: #1d1e20;
+    font-weight: 600;
+}
+
+.uly-pagination .page-dots {
+    color: var(--secondary);
+    padding: 0 3px;
+}
+

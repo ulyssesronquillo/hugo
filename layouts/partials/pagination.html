@@ -1,0 +1,56 @@
+{{- $paginator := .Paginator -}}
+{{- $current := $paginator.PageNumber -}}
+{{- $total := $paginator.TotalPages -}}
+
+{{- if gt $total 1 }}
+<nav class="uly-pagination" aria-label="Pagination">
+
+    {{- with $paginator.Prev }}
+    <a class="page-link" href="{{ .URL }}" aria-label="Previous page">‹</a>
+    {{- end }}
+
+    {{- range $paginator.Pagers }}
+        {{- if eq .PageNumber 1 }}
+            <a class="page-link{{ if eq $current 1 }} active{{ end }}"
+               href="{{ .URL }}"
+               {{ if eq $current 1 }}aria-current="page"{{ end }}>1</a>
+        {{- end }}
+    {{- end }}
+
+    {{- if gt $current 3 }}
+        <span class="page-dots">…</span>
+    {{- end }}
+
+    {{- range $paginator.Pagers }}
+        {{- $n := .PageNumber }}
+        {{- $show := or
+            (and (le $current 2) (le $n 3))
+            (and (ge $current (sub $total 1)) (ge $n (sub $total 2)))
+            (and (ge $n (sub $current 1)) (le $n (add $current 1)))
+        }}
+        {{- if and $show (gt $n 1) (lt $n $total) }}
+            <a class="page-link{{ if eq $current $n }} active{{ end }}"
+               href="{{ .URL }}"
+               {{ if eq $current $n }}aria-current="page"{{ end }}>{{ $n }}</a>
+        {{- end }}
+    {{- end }}
+
+    {{- if lt $current (sub $total 2) }}
+        <span class="page-dots">…</span>
+    {{- end }}
+
+    {{- range $paginator.Pagers }}
+        {{- if eq .PageNumber $total }}
+            <a class="page-link{{ if eq $current $total }} active{{ end }}"
+               href="{{ .URL }}"
+               {{ if eq $current $total }}aria-current="page"{{ end }}>{{ $total }}</a>
+        {{- end }}
+    {{- end }}
+
+    {{- with $paginator.Next }}
+    <a class="page-link" href="{{ .URL }}" aria-label="Next page">›</a>
+    {{- end }}
+
+</nav>
+{{- end }}
+

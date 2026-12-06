@@ -3,6 +3,9 @@ locale = "en-us"
 title = "uly.me"
 theme = "PaperMod"
 
+[pagination]
+  pagerSize: 15
+
 enableRobotsTXT = true
 
 [params]
