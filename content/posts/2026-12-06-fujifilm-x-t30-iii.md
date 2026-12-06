@@ -3,7 +3,9 @@ title: fujifilm x-t30 iii
 date: 2026-12-06
 draft: false
 ---
-For the first time ever, the Fujifilm X-T30 iii became the number one selling camera in Japan as of December 2026 according to Yodabashi's Top Ten List. It's not bad considering it's competing against some full frame cameras. The Fujifilm X100VI is still on high demand, but the X-T30 iii is no slouch. 
+For the first time, the Fujifilm X-T30 III has claimed the top spot on Yodobashi Camera’s Top Ten Best-Selling Cameras list in Japan as of December 2026. That’s quite an achievement, especially considering the competition includes several full-frame models. For a camera in its class, reaching number one is no small feat.
+
+The Fujifilm X100VI continues to be in high demand, but the X-T30 III is proving that it can hold its own. Its popularity shows that photographers aren’t necessarily looking for the biggest sensor or the most expensive camera. Sometimes, a well-balanced camera with the right features is all it takes to stand out.
 
 Differences 
 
@@ -20,6 +22,8 @@ Differences
 | Battery | NP-W126S | NP-W126S |
 | IBIS | No | No |
 
-It has the newer X-Processor 5 sensor, a higher video resolution at 6.2k/30p. The 2 missing simulations are Reala Ace and Nostalgic Negative. Both simulations you can download or create on the older X-T30 ii. Also, the program dial on top left has been replaced with the Simulation dial.
+The X-T30 III brings some notable upgrades, including the newer X-Processor 5 and improved video capabilities, with recording resolutions up to 6.2K at 30p. It also replaces the traditional drive dial on the top left with a dedicated Film Simulation dial, making it easier to switch between different looks while shooting.
 
-I have the Fujifilm X-T30 ii for 2 years now. I have no plans to upgrade it. Love it.
+There are two Film Simulations missing from the older X-T30 II: Reala Ace and Nostalgic Negative. However, both can be recreated or downloaded as custom film recipes for the X-T30 II, so they aren't necessarily a reason to upgrade. The newer model has its advantages, but the differences may not be significant enough for everyone.
+
+I've had my Fujifilm X-T30 II for two years now, and I have no plans to upgrade. It still does everything I need, and I absolutely love this camera. Sometimes, there's simply no reason to replace something you already enjoy using.
