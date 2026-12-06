@@ -22,3 +22,20 @@ h1, h2, h3, h4, h5, h6 {
 .footer span {
     display: block;
 }
+
+/* Dark theme link colors */
+.dark a {
+    color: #8AB4F8;
+}
+
+/* Link hover */
+.dark a:hover {
+    color: #B3D1FF;
+}
+
+/* Underline post links */
+.dark .post-content a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
