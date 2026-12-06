@@ -46,3 +46,4 @@ enableRobotsTXT = true
   name = "Search"
   url = "/search/"
   weight = 40
+
