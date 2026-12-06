@@ -1,4 +1,6 @@
-{{- $paginator := .Paginator -}}
+{{- $paginator := . -}}
+#{{- $paginator := .Paginator -}}
+
 {{- $current := $paginator.PageNumber -}}
 {{- $total := $paginator.TotalPages -}}
 
