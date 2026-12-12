@@ -1,15 +1,5 @@
 /* Increase PaperMod content width */
 
-@import url('https://fonts.googleapis.com/css2?family=Scope+One&display=swap');
-
-body {
-    font-family: 'Scope One', Georgia, serif;
-}
-
-h1, h2, h3, h4, h5, h6 {
-    font-family: 'Scope One', Georgia, serif;
-}
-
 :root {
     --main-width: 1100px;
     --nav-width: 1100px;
