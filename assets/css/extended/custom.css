@@ -9,6 +9,7 @@ body,
 .entry-header,
 .page-header {
     font-family: 'Scope One', serif !important;
+    text-transform: capitalize;
 }
 
 
