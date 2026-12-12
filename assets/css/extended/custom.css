@@ -1,14 +1,12 @@
 /* Increase PaperMod content width */
 
-@import url('https://fonts.googleapis.com/css2?family=Scope+One&display=swap');
-
 body,
 .post-content,
 .post-title,
 .entry-content,
 .entry-header,
 .page-header {
-    font-family: 'Scope One', serif !important;
+    font-family: 'Instrument Serif', serif !important;
 }
 
 
