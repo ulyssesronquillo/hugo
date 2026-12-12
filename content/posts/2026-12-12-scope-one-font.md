@@ -3,7 +3,7 @@ title: Scope One Font
 date: 2026-12-12
 draft: false
 ---
-Scope One it is. For now. A little bit of Scope One background.
+Scope One it is for now. Just a little bit of Scope One font background.
 
 Scope One is a serif typeface designed by Dalton Maag and commissioned by Google Fonts. Originally developed with presentation slides in mind, it brings the character of traditional print typography to modern digital screens. Its distinctive letter forms, tall lowercase characters, and subtle slab-serif appearance give it a classic editorial feel without looking dated. It has a personality that fits somewhere between traditional newspaper typography and contemporary web design.
 
