@@ -9,42 +9,42 @@
 /* Body typography */
 body {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: 16px;
+    font-size: 18px;
 }
 
 .post-content,
 .entry-content {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: 16px !important;
+    font-size: 18px !important;
     line-height: 1.65;
 }
 
 /* Article paragraphs and lists */
 .post-content p,
 .post-content li {
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.65;
 }
 
 /* Heading typography */
 h1, .post-title {
-    font-size: 2.2rem !important;
+    font-size: 36px !important;
 }
 
 h2 {
-    font-size: 1.9rem !important;
+    font-size: 30px !important;
 }
 
 h3 {
-    font-size: 1.6rem !important;
+    font-size: 25px !important;
 }
 
 h4 {
-    font-size: 1.35rem !important;
+    font-size: 21px !important;
 }
 
 h5 {
-    font-size: 1.2rem !important;
+    font-size: 18px !important;
 }
 
 /* Heading font family */
@@ -183,5 +183,4 @@ a:hover {
 .custom-footer {
     text-align: center;
     padding: 8px 0;
-    font-size: 13px;
 }
