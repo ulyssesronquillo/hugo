@@ -25,6 +25,14 @@ h1, h2, h3, h4, h5, h6,
     display: block;
 }
 
+html[data-theme="dark"] a {
+    color: #8AB4F8;
+}
+
+html[data-theme="dark"] a:hover {
+    color: #B3D1FF;
+}
+
 /* Theme-aware links */
 a {
     color: var(--primary);
