@@ -125,3 +125,33 @@ a:hover {
     --nav-width: 1100px;
     --article-width: 900px;
 }
+
+/* Site title: uly.me */
+.logo a {
+    font-size: 24px !important;
+}
+
+/* Main navigation menu */
+#menu a {
+    font-size: 18px !important;
+}
+
+/* Breadcrumb navigation */
+.breadcrumbs {
+    font-size: 16px !important;
+}
+
+/* Mobile navigation */
+@media screen and (max-width: 768px) {
+    .logo a {
+        font-size: 22px !important;
+    }
+
+    #menu a {
+        font-size: 17px !important;
+    }
+
+    .breadcrumbs {
+        font-size: 15px !important;
+    }
+}
