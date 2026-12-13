@@ -47,7 +47,3 @@ enableRobotsTXT = true
   name = "Search"
   url = "/search/"
   weight = 40
-
-[params.footer]
-    hideCopyright = false
-    text = "© 2026 [uly.me](https://uly.me/) · Powered by [Hugo](https://gohugo.io/) & [PaperMod](https://github.com/adityatelange/hugo-PaperMod/)"
