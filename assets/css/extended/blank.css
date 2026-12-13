@@ -66,20 +66,41 @@ h1, h2, h3, h4, h5, h6,
     display: block;
 }
 
-:root,
-html[data-theme="light"],
-html[data-theme="dark"] {
-    --primary: #3769A5;
-    --secondary: #244F85;
+/* Link and heading colors */
+:root {
+    --link-color: #3769A5;
+    --link-hover-color: #244F85;
 }
 
-/* Theme-aware links */
-a, a:visited {
-    color: var(--primary);
+/* Hyperlinks only */
+a,
+a:visited {
+    color: var(--link-color);
 }
 
-a:hover, a:focus {
-    color: var(--secondary);
+a:hover,
+a:focus {
+    color: var(--link-hover-color);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.entry-header {
+    color: var(--link-color);
+}
+
+/* Heading links */
+h1 a, h2 a, h3 a,
+h4 a, h5 a, h6 a,
+.post-title a {
+    color: var(--link-color);
+}
+
+h1 a:hover, h2 a:hover, h3 a:hover,
+h4 a:hover, h5 a:hover, h6 a:hover,
+.post-title a:hover {
+    color: var(--link-hover-color);
 }
 
 /* Underline post links */
@@ -106,14 +127,14 @@ a:hover, a:focus {
     height: 32px;
     padding: 0 8px;
     border-radius: 5px;
-    color: var(--primary);
+    color: var(--link-color);
     text-decoration: none;
     font-size: 13px;
 }
 
 .uly-pagination .page-link:hover {
     background: var(--code-bg);
-    color: var(--primary);
+    color: var(--link-hover-color);
 }
 
 .uly-pagination .page-link.active {
