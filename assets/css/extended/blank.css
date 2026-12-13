@@ -1,18 +1,21 @@
+
+/* Body typography */
 body,
 .post-content,
-.post-title,
-.entry-content,
-.entry-header,
-.page-header {
+.entry-content {
     font-family: 'Old Standard TT', serif !important;
-    font-size:calc(1rem + 2px);
+    font-size: calc(1rem + 2px);
 }
 
-h1, h2, h3, h4, h5, h6 {
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.entry-header {
     font-family: 'Sorts Mill Goudy', serif !important;
     text-transform: capitalize;
 }
 
+/* Footer */
 .footer {
     text-align: center;
     line-height: 1.8;
@@ -22,14 +25,13 @@ h1, h2, h3, h4, h5, h6 {
     display: block;
 }
 
-/* Dark theme link colors */
+/* Theme-aware links */
 a {
-    color: #8AB4F8;
+    color: var(--primary);
 }
 
-/* Link hover */
 a:hover {
-    color: #B3D1FF;
+    color: var(--secondary);
 }
 
 /* Underline post links */
@@ -37,7 +39,6 @@ a:hover {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
-
 
 /* Compact numbered pagination */
 .uly-pagination {
@@ -57,19 +58,19 @@ a:hover {
     height: 34px;
     padding: 0 9px;
     border-radius: 5px;
-    color: #8AB4F8;
+    color: var(--primary);
     text-decoration: none;
     font-size: 14px;
 }
 
 .uly-pagination .page-link:hover {
-    background: #30363d;
-    color: #B3D1FF;
+    background: var(--code-bg);
+    color: var(--primary);
 }
 
 .uly-pagination .page-link.active {
-    background: #8AB4F8;
-    color: #1d1e20;
+    background: var(--tertiary);
+    color: var(--theme);
     font-weight: 600;
 }
 
