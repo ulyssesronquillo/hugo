@@ -66,13 +66,20 @@ h1, h2, h3, h4, h5, h6,
     display: block;
 }
 
-/* Link and heading colors */
-:root {
+/* Light theme colors */
+:root,
+html[data-theme="light"] {
     --link-color: #3769A5;
     --link-hover-color: #244F85;
 }
 
-/* Hyperlinks only */
+/* Dark theme colors */
+html[data-theme="dark"] {
+    --link-color: #8AB4F8;
+    --link-hover-color: #B3D1FF;
+}
+
+/* Hyperlinks */
 a,
 a:visited {
     color: var(--link-color);
