@@ -9,42 +9,42 @@
 /* Body typography */
 body {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: 20px;
+    font-size: 18px;
 }
 
 .post-content,
 .entry-content {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: 20px !important;
-    line-height: 1.7;
+    font-size: 18px !important;
+    line-height: 1.65;
 }
 
 /* Article paragraphs and lists */
 .post-content p,
 .post-content li {
-    font-size: 20px;
-    line-height: 1.7;
+    font-size: 18px;
+    line-height: 1.65;
 }
 
 /* Heading typography */
 h1, .post-title {
-    font-size: 2.5rem !important;
+    font-size: 2.2rem !important;
 }
 
 h2 {
-    font-size: 2.1rem !important;
+    font-size: 1.9rem !important;
 }
 
 h3 {
-    font-size: 1.8rem !important;
+    font-size: 1.6rem !important;
 }
 
 h4 {
-    font-size: 1.5rem !important;
+    font-size: 1.35rem !important;
 }
 
 h5 {
-    font-size: 1.3rem !important;
+    font-size: 1.2rem !important;
 }
 
 /* Heading font family */
@@ -58,8 +58,8 @@ h1, h2, h3, h4, h5, h6,
 /* Footer */
 .footer {
     text-align: center;
-    line-height: 1.8;
-    font-size: 15px !important;
+    line-height: 1.6;
+    font-size: 13px !important;
 }
 
 .footer span {
@@ -95,7 +95,7 @@ a:hover {
     justify-content: center;
     align-items: center;
     gap: 6px;
-    margin: 35px 0;
+    margin: 30px 0;
     flex-wrap: wrap;
 }
 
@@ -103,13 +103,13 @@ a:hover {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 34px;
-    height: 34px;
-    padding: 0 9px;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 8px;
     border-radius: 5px;
     color: var(--primary);
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 .uly-pagination .page-link:hover {
@@ -137,31 +137,31 @@ a:hover {
 
 /* Site title: uly.me */
 .logo a {
-    font-size: 32px !important;
+    font-size: 27px !important;
 }
 
 /* Main navigation menu */
 #menu a {
-    font-size: 24px !important;
+    font-size: 20px !important;
 }
 
 /* Breadcrumb navigation */
 .breadcrumbs {
-    font-size: 18px !important;
+    font-size: 16px !important;
 }
 
 /* Mobile navigation */
 @media screen and (max-width: 768px) {
     .logo a {
-        font-size: 22px !important;
+        font-size: 20px !important;
     }
 
     #menu a {
-        font-size: 17px !important;
+        font-size: 15px !important;
     }
 
     .breadcrumbs {
-        font-size: 15px !important;
+        font-size: 14px !important;
     }
 }
 
@@ -169,8 +169,8 @@ a:hover {
 .breadcrumbs,
 .breadcrumbs a,
 .breadcrumbs span {
-    font-size: 18px !important;
-    line-height: 1.6;
+    font-size: 16px !important;
+    line-height: 1.5;
     margin: 5px 0;
 }
 
@@ -182,6 +182,6 @@ a:hover {
 /* Custom one-line footer */
 .custom-footer {
     text-align: center;
-    padding: 10px 0;
-    font-size: 15px;
+    padding: 8px 0;
+    font-size: 13px;
 }
