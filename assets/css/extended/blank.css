@@ -164,3 +164,15 @@ a:hover {
     line-height: 1.6;
     margin: 5px 0;
 }
+
+/* Hide original PaperMod footer */
+.footer .footer-credits {
+    display: none;
+}
+
+/* Custom one-line footer */
+.custom-footer {
+    text-align: center;
+    padding: 10px 0;
+    font-size: 15px;
+}
