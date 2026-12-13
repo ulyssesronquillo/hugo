@@ -50,5 +50,5 @@ enableRobotsTXT = true
 
 [params.footer]
     hideCopyright = true
-    text = "© 2026 [uly.me](https://uly.me/) · Powered by [Hugo](https://gohugo.io/) & [PaperMod](https://github.com/adityatelange/hugo-PaperMod/)"
+    text = "..."
 
