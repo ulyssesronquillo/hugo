@@ -5,6 +5,7 @@ body,
 .entry-header,
 .page-header {
     font-family: 'Old Standard TT', serif !important;
+    font-size:calc(1rem + 2px);
 }
 
 h1, h2, h3, h4, h5, h6 {
