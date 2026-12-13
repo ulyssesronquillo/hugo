@@ -4,7 +4,7 @@ body,
 .post-content,
 .entry-content {
     font-family: 'Cormorant Garamond', serif !important;
-    font-size: calc(1rem + 2px);
+    font-size: 18px;
 }
 
 /* Headings */
