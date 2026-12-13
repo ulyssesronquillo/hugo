@@ -48,7 +48,4 @@ enableRobotsTXT = true
   url = "/search/"
   weight = 40
 
-[params.footer]
-    hideCopyright = true
-    text = "..."
 
