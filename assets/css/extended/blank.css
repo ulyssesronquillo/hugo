@@ -146,7 +146,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 
 .uly-pagination .page-link.active {
     background: var(--tertiary);
-    color: var(--theme);
+    color: var(--primary);
     font-weight: 400;
 }
 
