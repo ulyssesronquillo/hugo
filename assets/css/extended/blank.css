@@ -6,15 +6,23 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('/fonts/cormorant-garamond.woff2') format('woff2');
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* Body typography */
 body {
-    font-family: 'Playfair Display', serif !important;
+    font-family: 'Cormorant Garamond', serif !important;
     font-size: 22px !important;
 }
 
 .post-content,
 .entry-content {
-    font-family: 'Playfair Display', serif !important;
+    font-family: 'Cormorant Garamond', serif !important;
     font-size: 22px !important;
     line-height: 1.7;
 }
