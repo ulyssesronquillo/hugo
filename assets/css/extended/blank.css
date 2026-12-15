@@ -9,20 +9,20 @@
 /* Body typography */
 body {
     font-family: 'Playfair Display', serif !important;
-    font-size: 18px;
+    font: size 20px;
 }
 
 .post-content,
 .entry-content {
     font-family: 'Playfair Display', serif !important;
-    font-size: 18px !important;
+    font-size: 20px !important;
     line-height: 1.65;
 }
 
 /* Article paragraphs and lists */
 .post-content p,
 .post-content li {
-    font-size: 18px;
+    font-size: 20px;
     line-height: 1.65;
 }
 
