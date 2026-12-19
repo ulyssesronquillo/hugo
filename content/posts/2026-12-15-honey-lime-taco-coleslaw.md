@@ -3,7 +3,7 @@ title: Honey-Lime Taco Coleslaw
 date: 2026-12-14
 draft: false
 cover:
-  image: "https://s3.us-east-2.amazonaws.com/javison.com/20251001/DSCF4943.jpg"
+  image: "https://live.staticflickr.com/65535/55666126443_d0af522025_c.jpg"
   alt: "Atlanta"
   relative: false
 ---
