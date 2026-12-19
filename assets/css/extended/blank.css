@@ -14,6 +14,30 @@
     font-display: swap;
 }
 
+/* Full browser-width cover image on single posts */
+.post-single .entry-cover {
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.post-single .entry-cover img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+/* Responsive height */
+@media (max-width: 768px) {
+    .post-single .entry-cover img {
+        height: 280px;
+    }
+}
+
 /* Body typography */
 body {
     font-family: 'Cormorant Garamond', serif !important;
