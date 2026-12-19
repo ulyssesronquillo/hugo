@@ -1,0 +1,13 @@
+{{ define "main" }}
+
+{{- if .Params.cover.image }}
+<div class="list-cover">
+    <img src="{{ .Params.cover.image }}"
+         alt="{{ .Params.cover.alt }}"
+         loading="lazy">
+</div>
+{{- end }}
+
+{{- partial "list.html" . }}
+
+{{ end }}

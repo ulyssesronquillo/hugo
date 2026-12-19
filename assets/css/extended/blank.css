@@ -35,6 +35,18 @@
     }
 }
 
+.list-cover {
+    width: 100%;
+    margin: 2rem 0 3rem;
+}
+
+.list-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
 /* Body typography */
 body {
     font-family: 'Cormorant Garamond', serif !important;
