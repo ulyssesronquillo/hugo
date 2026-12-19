@@ -2,10 +2,6 @@
 title: Honey-Lime Taco Coleslaw
 date: 2026-12-14
 draft: false
-cover:
-  image: "https://live.staticflickr.com/65535/55704354383_4fdccfbaec_3k.jpg"
-  alt: "Atlanta"
-  relative: false
 ---
 A fresh, crunchy, slightly sweet and tangy slaw that's perfect for fish tacos, shrimp tacos, carne asada, or pulled pork tacos.
 
