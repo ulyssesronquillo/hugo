@@ -36,15 +36,15 @@ body {
 
 /* Heading typography */
 h1, .post-title {
-    font-size: 48px !important;
+    font-size: 60px !important;
 }
 
 h2 {
-    font-size: 36px !important;
+    font-size: 48px !important;
 }
 
 h3 {
-    font-size: 30px !important;
+    font-size: 36px !important;
 }
 
 h4 {
