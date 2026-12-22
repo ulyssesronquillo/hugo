@@ -57,7 +57,7 @@ Coconut Milk Dessert (Ginataang Bilo-Bilo) is a traditional Philippine dessert m
 - Adjust sugar and coconut milk to your preference.
 - Serve warm or refrigerate for a chilled dessert.
 
-# Tips for Authentic Ginataang Bilo-Bilo
+# Tips
 
 - **Use full-fat coconut milk** for a richer, creamier texture.
 - **Use glutinous rice flour**, not regular rice flour, for chewy bilo-bilo.
