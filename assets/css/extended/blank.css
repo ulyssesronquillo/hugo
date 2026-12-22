@@ -254,3 +254,19 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     text-align: center;
     padding: 8px 0;
 }
+
+.qr-code {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 14px;
+    color: var(--secondary);
+}
+
+.qr-code img {
+    display: block;
+    margin: 12px auto;
+    width: 150px;
+    height: 150px;
+}
