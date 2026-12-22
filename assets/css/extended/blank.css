@@ -1,12 +1,4 @@
 @font-face {
-    font-family: 'Playfair Display';
-    src: url('/fonts/playfair-display.woff2') format('woff2');
-    font-weight: 400 700;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
     font-family: 'Cormorant Garamond';
     src: url('/fonts/cormorant-garamond.woff2') format('woff2');
     font-weight: 400 700;
@@ -193,12 +185,12 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 
 /* Site title: uly.me */
 .logo a {
-    font-size: 29px !important;
+    font-size: 36px !important;
 }
 
 /* Main navigation menu */
 #menu a {
-    font-size: 20px !important;
+    font-size: 36px !important;
 }
 
 /* Breadcrumb navigation */
