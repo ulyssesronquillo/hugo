@@ -270,3 +270,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     width: 150px;
     height: 150px;
 }
+
+.article-qr-title {
+    padding: 10px 0;
+}

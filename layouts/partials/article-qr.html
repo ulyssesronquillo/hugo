@@ -1,5 +1,5 @@
 <div class="article-qr">
-    <div class="article-qr-title">Scan to read: {{ .Title }}</div>
+    <div class="article-qr-title">Scan to read: "{{ .Title }}"</div>
     <img
         src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data={{ .Permalink | urlquery }}"
         alt="QR code linking to {{ .Title }}"
