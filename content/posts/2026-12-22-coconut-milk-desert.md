@@ -3,7 +3,7 @@ title: Coconut Milk Desert
 date: 2026-12-22
 draft: false
 ---
-Coconut Milk Dessert (Ginataan Bilo-Bilo) is a traditional Philippine dessert made with chewy glutinous rice balls, coconut milk, sweet potatoes, saba bananas, jackfruit, and tapioca pearls. It's creamy, sweet, and delicious served warm or chilled.
+Coconut Milk Dessert (Ginataan Bilo-Bilo) is a traditional Philippine dessert made with chewy glutinous rice balls, coconut milk, sweet potatoes, plantain (saba) bananas, jackfruit, and tapioca pearls. It's creamy, sweet, and delicious served warm or chilled.
 
 # Ingredients
 
@@ -18,7 +18,7 @@ Coconut Milk Dessert (Ginataan Bilo-Bilo) is a traditional Philippine dessert ma
 - 2 cups water
 - ½–¾ cup brown or white sugar
 - 1 cup sweet potato, cubed
-- 2 saba bananas, sliced
+- 2 plantain (saba) bananas, sliced
 - ½ cup cooked tapioca pearls (sago)
 - ½ cup ripe jackfruit (langka), sliced
 - Pinch of salt
