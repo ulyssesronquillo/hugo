@@ -3,8 +3,6 @@ title: delete files other than
 date: 2026-12-23
 draft: false
 ---
-# Delete All Files Except Those Matching a Specific Pattern
-
 There may be situations where you need to delete all files in a directory except those matching a specific filename pattern.
 
 For example, imagine you have 100 files in a directory, but you only want to keep files that start with `uly` and end with `.txt`. Manually selecting and deleting the unwanted files would be tedious, especially when dealing with hundreds or thousands of files.
