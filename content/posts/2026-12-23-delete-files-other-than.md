@@ -11,7 +11,7 @@ For example, imagine you have 100 files in a directory, but you only want to kee
 
 Fortunately, the Linux `find` command provides a simple and efficient way to accomplish this.
 
-## Step 1: Preview the Files Before Deleting
+# Step 1: Preview the Files Before Deleting
 
 Before running any destructive command, it's always a good practice to verify which files will be affected.
 
@@ -25,7 +25,7 @@ Review the output carefully to ensure that only the files you intend to remove a
 
 **Important:** This command only displays matching files. Nothing is deleted.
 
-## Step 2: Delete the Unwanted Files
+# Step 2: Delete the Unwanted Files
 
 Once you've verified the list, run the following command to permanently delete those files:
 
@@ -37,7 +37,7 @@ This removes all regular files in the current directory except those whose names
 
 **Warning:** The `-delete` option permanently removes files without prompting for confirmation. Make sure you've reviewed the results from Step 1 before proceeding.
 
-## Understanding the Command
+# Understanding the Command
 
 Here's a breakdown of the options used:
 
@@ -58,7 +58,7 @@ For example, the following files would be preserved:
 
 All other regular files in the current directory would be deleted, including hidden files that don't match the pattern.
 
-## Final Thoughts
+# Final Thoughts
 
 The Linux `find` command is a powerful tool for managing files, particularly when you need to perform bulk operations based on filename patterns.
 
