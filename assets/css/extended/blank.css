@@ -137,6 +137,14 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     text-underline-offset: 3px;
 }
 
+.post-content p {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    overflow-wrap: break-word;
+}
+
 /* Compact numbered pagination */
 .uly-pagination {
     display: flex;
