@@ -2,6 +2,4 @@
 title: "welcome"
 ---
 
-Welcome.
-
-
+Welcome to my site. It's powered by Hugo and Papermod.
