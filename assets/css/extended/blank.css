@@ -137,7 +137,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     text-underline-offset: 3px;
 }
 
-.post-content p, .entry-header p {
+.post-content p, .entry-content p {
     text-align: justify;
     text-justify: inter-word;
     hyphens: auto;
