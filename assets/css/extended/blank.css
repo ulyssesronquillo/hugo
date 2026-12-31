@@ -302,13 +302,17 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 
 /* Archives */
 .archive-month {
-    margin-bottom: 30px;
+    display: block;
+    width: 100%;
+    margin: 0 0 30px;
+    clear: both;
 }
 
 .archive-header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    width: 100%;
 }
 
 .archive-header h2 {
@@ -322,23 +326,30 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 }
 
 .archive-month hr {
+    display: block;
+    width: 100%;
     margin: 10px 0;
     border: 0;
     border-top: 1px solid var(--border);
 }
 
 .archive-entries {
-    margin: 0 !important;
-    padding: 0 !important;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    clear: both;
 }
 
 .archive-entry {
     display: flex;
     align-items: baseline;
     gap: 12px;
-    margin: 0 !important;
-    padding: 4px 0 !important;
-    text-indent: 0 !important;
+    width: 100%;
+    margin: 0;
+    padding: 4px 0;
+    clear: both;
+    text-align: left;
 }
 
 .archive-date {
