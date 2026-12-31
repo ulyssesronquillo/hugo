@@ -13,6 +13,7 @@ enableRobotsTXT = true
   ShowReadingTime = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  ShowWordCount = true
   disableThemeToggle = false
 
 [permalinks]
