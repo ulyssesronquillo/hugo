@@ -163,6 +163,7 @@
     function initHamburger() {
         const menu = document.getElementById("menu");
         const nav = menu ? menu.parentElement : null;
+        const isOpen = nav.classList.toggle("uly-menu-open");
 
         if (!nav || !menu) {
             console.error("Hamburger: navigation or menu not found.", {

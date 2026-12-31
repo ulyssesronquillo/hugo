@@ -562,3 +562,38 @@ body:has(#menu-parent.uly-menu-open) #menu {
     background: var(--code-bg);
 }
 
+/* Hamburger dropdown */
+#menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    flex-direction: column;
+    width: 240px;
+    padding: 12px;
+    margin: 0;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+}
+
+/* Show dropdown when parent is open */
+#menu.parent-open {
+    display: flex !important;
+}
+
+/* Visible menu links */
+#menu li {
+    display: block !important;
+    width: 100%;
+}
+
+#menu a {
+    display: block !important;
+    padding: 12px;
+    color: var(--primary) !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
