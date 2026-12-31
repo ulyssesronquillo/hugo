@@ -278,24 +278,24 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 
 /* Homepage featured first post metadata */
 .first-entry .entry-footer {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
 
 /* Homepage regular post metadata */
 .post-entry .entry-footer {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
 
 /* Single post metadata */
 .post-single .post-meta {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
 
 /* Section page metadata */
 .page-header .post-meta {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
