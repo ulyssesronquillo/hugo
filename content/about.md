@@ -4,7 +4,7 @@ hidemeta: true
 comments: false
 showBreadCrumbs: false
 ---
-### about
+# personal
 
 - senior cloud engineer at [cardinal health](http://cardinalhealth.com)
 - [certified aws solutions architect associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
@@ -17,7 +17,7 @@ showBreadCrumbs: false
 - photos: [flicker](https://www.flickr.com/photos/199792240@N07/). [gallery](https://s3.us-east-2.amazonaws.com/javison.com/index.html). [javison](https://javison.com). 
 - cameras: nikon [d90](https://www.nikonusa.com/en/nikon-products/product-archive/dslr-cameras/d90.html). [d700](https://www.nikonusa.com/en/nikon-products/product-archive/dslr-cameras/d700.html). fuji [xt30 ii](https://fujifilm-x.com/en-us/products/cameras/x-t30-ii/)
 
-### cloud
+# cloud
 
 - [aws](http://aws.amazon.com/) – amazon cloud services
 - [azure](https://azure.microsoft.com/en-us/) – microsoft cloud services
@@ -26,7 +26,7 @@ showBreadCrumbs: false
 - [digital ocean](https://www.digitalocean.com/) – ssd cloud server
 - [docker](http://docker.com) – containers for distributed apps
 
-### aws
+# aws
 
 - [vpc](https://aws.amazon.com/documentation/vpc/), [load balancing](https://aws.amazon.com/documentation/elastic-load-balancing/), [auto scaling](https://aws.amazon.com/documentation/autoscaling/), [route53](https://aws.amazon.com/documentation/route53/)
 - [ec2](https://aws.amazon.com/documentation/ec2/), [lightsail](https://aws.amazon.com/documentation/lightsail/), [github](https://github.com/), [docker](https://www.docker.com/), [kubernetes](https://kubernetes.io/)
@@ -39,7 +39,7 @@ showBreadCrumbs: false
 - [sys mgr](https://docs.aws.amazon.com/systems-manager/?id=docs_gateway), [trusted advisor](https://aws.amazon.com/premiumsupport/technology/trusted-advisor/), [flowlogs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
 - [config](https://docs.aws.amazon.com/config/?id=docs_gateway), [cert mgr](https://docs.aws.amazon.com/acm/?id=docs_gateway), [directory service](https://docs.aws.amazon.com/directory-service/?id=docs_gateway)
 
-### gcp
+# gcp
 
 - [compute engine](https://cloud.google.com/compute/), [app engine](https://cloud.google.com/appengine/), [kubernetes](https://cloud.google.com/kubernetes-engine/)
 - [container registry](https://cloud.google.com/container-registry/), [functions](https://cloud.google.com/functions/), [sdk](https://cloud.google.com/sdk/)
@@ -48,7 +48,7 @@ showBreadCrumbs: false
 - [iam](https://cloud.google.com/iam/), [cloud dns](https://cloud.google.com/dns/), [cloud vpn](https://cloud.google.com/hybrid-connectivity/), [cloud cdn](https://cloud.google.com/dns/)
 - [cloud storage](https://cloud.google.com/storage/), [pd](https://cloud.google.com/storage/), [cloud filestore](https://cloud.google.com/filestore/)
 
-### cloud documentation
+# cloud documentation
 
 - [aws documentation](https://aws.amazon.com/documentation/) - aws documentation
 - [aws news blog](https://aws.amazon.com/blogs/aws/) – aws news blog
@@ -57,7 +57,7 @@ showBreadCrumbs: false
 - [google cloud platform blog](https://cloudplatform.googleblog.com/) - gcp docs
 - [microsoft azure blog](https://azure.microsoft.com/en-us/blog/) - azure docs
 
-### os
+# os
 
 - [ubuntu](http://ubuntu.com) – my linux server of choice
 - [fedora](http://fedoraproject.org) – linux distro by redhat
@@ -66,7 +66,7 @@ showBreadCrumbs: false
 - [howtoforge](http://howtoforge.com) – user-friendly linux tutorials
 - [tecmint](http://www.tecmint.com/) – linux how to guide
 
-### software
+# software
 
 - [apache](http://httpd.apache.org/) – an open-source http server
 - [nginx](http://nginx.org/en/) – a http, proxy, reverse proxy server
@@ -75,7 +75,7 @@ showBreadCrumbs: false
 - [varnish](https://www.varnish-cache.org/) – web appl caching accelerator
 - [wordpress](http://wordpress.org) – cms for creating sites or blogs
 
-### php
+# php
 
 - [php.net](http://php.net) – the official php website
 - [laravel](http://laravel.com) – the future of php framework
@@ -84,7 +84,7 @@ showBreadCrumbs: false
 - [slim framework](http://www.slimframework.com/) – a micro framework
 - [hhvm](http://hhvm.com/) – facebook’s open-source php vm
 
-### ai
+# ai
 
 - [chatgpt](https://chatgpt.com) - ai chatbot from openai
 - [copilot](https://copilot.microsoft.com) - microsoft ai-powered assistant
@@ -94,7 +94,7 @@ showBreadCrumbs: false
 - [perplexity](https://www.perplexity.ai/) - ai-powered machine with llms
 - [deepseek](https://deepseek.com) - ai-powered llm from china
 
-### html5
+# html5
 
 - [html5 boilerplate](http://html5boilerplate.com/) – front-end template
 - [html5 rocks](http://www.html5rocks.com/en/) – html5 tutorials
@@ -103,7 +103,7 @@ showBreadCrumbs: false
 - [alistapart](http://alistapart.com) – for making websites
 - [html5](https://developer.mozilla.org/en-us/docs/web/guide/html/html5) – mozilla developer network guide
 
-### css3
+# css3
 
 - [w3c css](http://www.w3.org/style/css/) – css homepage
 - [bootstrap](http://getbootstrap.com/) – css framework
@@ -112,7 +112,7 @@ showBreadCrumbs: false
 - [html kickstart](http://www.99lime.com/elements/) – a bootstrap alternative
 - [css-tricks](http://css-tricks.com/) – css resource
 
-### javascript
+# javascript
 
 - [javascript](https://developer.mozilla.org/en-us/docs/web/javascript) – guides, tutorials, resources
 - [jquery](http://jquery.com) – fast, small javascript library
@@ -121,7 +121,7 @@ showBreadCrumbs: false
 - [node.js](http://nodejs.org) – platform for fast, scalable apps
 - [eloquent javascript](http://eloquentjavascript.net/) – intro to javascript
 
-### python
+# python
 
 - [python.org](https://python.org) - python website
 - [python tutorial](https://www.w3schools.com/python/) - w3schools tutorial
@@ -130,7 +130,7 @@ showBreadCrumbs: false
 - [jupyter notebook](https://jupyter.org/) - jupyter notebook
 - [tutorialspoint](https://www.tutorialspoint.com/python/index.htm) - yet another tutorial
 
-### machine learning
+# machine learning
 
 - [machine learning mastery](https://machinelearningmastery.com/blog/) - ml blog
 - [deep learning](https://www.deeplearning.ai/) - courses on ai and ml
@@ -140,7 +140,7 @@ showBreadCrumbs: false
 - [kaggle](https://www.kaggle.com/) - largest ai and ml community
 - [open ml](https://www.openml.org/) - worldwide machine learning lab
 
-### 0-9, a-c
+# 0-9, a-c
 
 - [9to5linux](https://9to5linux.com/), [9to5mac](https://9to5mac.com/), [anandtech](https://www.anandtech.com/)
 - [adage](https://adage.com/), [appleinsider](http://appleinsider.com/), [arstechnica](https://arstechnica.com/)
@@ -148,7 +148,7 @@ showBreadCrumbs: false
 - [bloomberg](https://www.bloomberg.com/technology), [cnet](https://cnet.com/news/), [bbc innovation](https://www.bbc.com/innovation)
 - [bgr](https://bgr.com/), [ai news](https://www.artificialintelligence-news.com)
 
-### c-g
+# c-g
 
 - [computerworld](https://computerworld.com/), [digitaltrends](https://digitaltrends.com/), [engadget](https://engadget.com/)
 - [extremetech](https://www.extremetech.com/), [fastcompany](https://www.fastcompany.com/), [geekwire](https://geekwire.com/)
@@ -156,14 +156,14 @@ showBreadCrumbs: false
 - [googleblog](https://blog.google/), [govtech](https://www.govtech.com/), [business](https://www.cnn.com/business/tech)
 - [crn](https://www.crn.com/), [computer society](https://www.computer.org/publications/tech-news), [fortune tech](https://fortune.com/section/tech/)
 
-### h-n
+# h-n
 
 - [hackernews](https://thehackernews.com/?m=1), [howtogeek](https://howtogeek.com/), [informationweek](https://informationweek.com/)
 - [infoworld](https://www.infoworld.com/), [itechpost](https://www.itechpost.com/), [lifehacker](https://lifehacker.com/)
 - [macrumors](https://macrumors.com/), [mashable](https://mashable.com/), [macworld](https://macworld.com/), [new scientist](https://www.newscientist.com/subject/technology/)
 - [mit tech review](https://www.technologyreview.com/), [mit news](https://news.mit.edu/), [nbc news tech](https://www.nbcnews.com/tech-media)
 
-### o-t
+# o-t
 
 - [pcworld](https://www.pcworld.com/), [readwrite](https://readwrite.com/), [reuters technology](https://www.reuters.com/technology/)
 - [slashdot](https://slashdot.com), [slashgear](https://slashgear.com/), [tedtalk](https://www.ted.com/talks)
@@ -171,7 +171,7 @@ showBreadCrumbs: false
 - [technorati](https://technorati.com), [phys.org](https://phys.org/), [information](https://www.theinformation.com/)
 - [rest of world](https://restofworld.org/), [scientific](https://www.scientificamerican.com/), [scitech](https://scitechdaily.com/)
 
-### t-z
+# t-z
 
 - [techradar](https://www.techradar.com/), [techrepublic](https://techrepublic.com/), [techtimes](https://www.techtimes.com/)
 - [theregister](https://theregister.com), [thenextweb](https://thenextweb.com/), [theverge](https://theverge.com/)
@@ -179,7 +179,7 @@ showBreadCrumbs: false
 - [wired](https://wired.com/), [zdnet](https://zdnet.com/), [yahoo](https://tech.yahoo.com/), [independent](https://www.the-independent.com/tech), [tech](https://tech.co/)
 - [wsj tech](https://www.wsj.com/tech?mod=nav_top_section), [tech news world](https://www.technewsworld.com/), [guardian](https://www.theguardian.com/uk/technology)
 
-### web
+# web
 
 - [sublime text](https://www.sublimetext.com/), [google fonts](http://fonts.google.com), [pageinsights](https://developers.google.com/speed/pagespeed/insights/)
 - [semantic ui](https://semantic-ui.com/), [grunt](https://gruntjs.com/), [codepen](https://codepen.io/)
