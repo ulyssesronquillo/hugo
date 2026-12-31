@@ -1,3 +1,8 @@
+
+/* =========================================
+   1. FONTS
+========================================= */
+
 @font-face {
     font-family: 'Cormorant Garamond';
     src: url('/fonts/cormorant-garamond.woff2') format('woff2');
@@ -6,48 +11,81 @@
     font-display: swap;
 }
 
-/* Cover image constrained to post content width */
-.post-single .entry-cover {
-    width: 100%;
-    margin: 2rem 0 3rem;
+
+/* =========================================
+   2. SITE WIDTH
+========================================= */
+
+:root {
+    --main-width: 1100px;
+    --nav-width: 1100px;
+    --article-width: 900px;
 }
 
-.post-single .entry-cover img {
-    width: 100%;
-    height: auto;
-    max-height: none;
-    object-fit: contain;
-    border-radius: 8px;
+
+/* =========================================
+   3. THEME COLORS
+========================================= */
+
+/* Light theme */
+:root,
+html[data-theme="light"] {
+    --link-color: #7040a0;
+    --link-hover-color: #8959b8;
 }
 
-/* Responsive height */
-@media (max-width: 768px) {
-    .post-single .entry-cover img {
-        height: 280px;
-    }
+/* Dark theme */
+html[data-theme="dark"] {
+    --link-color: #bb9af7;
+    --link-hover-color: #d6bbfb;
 }
 
-/* Body typography */
-body {
+
+/* =========================================
+   4. TYPOGRAPHY
+========================================= */
+
+/* Global font */
+body,
+.post-content,
+.entry-content,
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.entry-header {
     font-family: 'Cormorant Garamond', serif !important;
+}
+
+/* Body */
+body {
     font-size: 22px !important;
 }
 
+/* Article content */
 .post-content,
 .entry-content {
-    font-family: 'Cormorant Garamond', serif !important;
     font-size: 24px !important;
     line-height: 1.7;
 }
 
-/* Article paragraphs and lists */
+/* Paragraphs and lists */
 .post-content p,
-.post-content li {
+.post-content li,
+.entry-content p {
     font-size: 24px !important;
     line-height: 1.7;
 }
 
-/* Heading typography */
+/* Paragraph alignment */
+.post-content p,
+.entry-content p {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    overflow-wrap: break-word;
+}
+
+/* Headings */
 h1, .post-title {
     font-size: 60px !important;
 }
@@ -71,37 +109,16 @@ h5 {
 h1, h2, h3, h4, h5, h6,
 .post-title,
 .entry-header {
-    font-family: 'Cormorant Garamond', serif !important;
     text-transform: capitalize;
     line-height: 1.3;
-}
-
-/* Footer */
-.footer {
-    text-align: center;
-    line-height: 1.6;
-    font-size: 22px !important;
-}
-
-.footer span {
-    display: block;
-}
-
-/* Light theme colors */ 
-:root,
-html[data-theme="light"] {
-    --link-color: #7040a0;
-    --link-hover-color: #8959b8;
+    color: var(--link-color);
 }
 
 
-/* Dark theme colors */
-html[data-theme="dark"] {
-    --link-color: #bb9af7;
-    --link-hover-color: #d6bbfb;
-}
+/* =========================================
+   5. LINKS
+========================================= */
 
-/* Hyperlinks */
 a,
 a:visited {
     color: var(--link-color);
@@ -110,13 +127,6 @@ a:visited {
 a:hover,
 a:focus {
     color: var(--link-hover-color);
-}
-
-/* Headings */
-h1, h2, h3, h4, h5, h6,
-.post-title,
-.entry-header {
-    color: var(--link-color);
 }
 
 /* Heading links */
@@ -132,28 +142,79 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     color: var(--link-hover-color);
 }
 
-/* Underline post links */
+/* Article links */
 .post-content a {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
 
-.post-content p, .entry-content p {
-    text-align: justify;
-    text-justify: inter-word;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-    overflow-wrap: break-word;
+
+/* =========================================
+   6. HEADER & NAVIGATION
+========================================= */
+
+/* Site title */
+.logo a {
+    font-size: 36px !important;
 }
 
-/* Compact numbered pagination */
+/* Main menu */
+#menu a {
+    font-size: 24px !important;
+}
+
+/* Breadcrumbs */
+.breadcrumbs,
+.breadcrumbs a,
+.breadcrumbs span {
+    font-size: 17px !important;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+
+/* =========================================
+   7. POST COVERS
+========================================= */
+
+.post-single .entry-cover {
+    width: 100%;
+    margin: 2rem 0 3rem;
+}
+
+.post-single .entry-cover img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+
+/* =========================================
+   8. POST METADATA
+========================================= */
+
+.first-entry .entry-footer,
+.post-entry .entry-footer,
+.post-single .post-meta,
+.page-header .post-meta {
+    font-size: 1.2rem !important;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   9. PAGINATION
+========================================= */
+
 .uly-pagination {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 6px;
     margin: 30px 0;
-    flex-wrap: wrap;
 }
 
 .uly-pagination .page-link {
@@ -185,76 +246,99 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     padding: 0 3px;
 }
 
-/* Increase PaperMod content width */
-:root {
-    --main-width: 1100px;
-    --nav-width: 1100px;
-    --article-width: 900px;
+
+/* =========================================
+   10. ARCHIVES
+========================================= */
+
+.archive-month {
+    margin-bottom: 30px;
 }
 
-/* Site title: uly.me */
-.logo a {
-    font-size: 36px !important;
+.archive-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 100%;
 }
 
-/* Main navigation menu */
-#menu a {
-    font-size: 24px !important;
+.archive-header h2 {
+    margin: 0;
+    font-size: 22px;
 }
 
-/* Breadcrumb navigation */
-.breadcrumbs,
-.breadcrumbs a,
-.breadcrumbs span {
-    font-size: 17px !important;
-    line-height: 1.5;
-    margin: 5px 0;
+.archive-header span {
+    color: var(--secondary);
+    font-size: 15px;
 }
 
-/* Mobile navigation */
-@media screen and (max-width: 768px) {
-    .logo a {
-        font-size: 22px !important;
-    }
-
-    #menu a {
-        font-size: 16px !important;
-    }
-
-    .breadcrumbs,
-    .breadcrumbs a,
-    .breadcrumbs span {
-        font-size: 14px !important;
-    }
-
-    h1, .post-title {
-        font-size: 32px !important;
-    }
-
-    h2 {
-        font-size: 27px !important;
-    }
-
-    h3 {
-        font-size: 23px !important;
-    }
-
-    .post-content,
-    .entry-content {
-        font-size: 18px !important;
-    }
+.archive-month hr {
+    width: 100%;
+    margin: 10px 0;
+    border: 0;
+    border-top: 1px solid var(--border);
 }
 
-/* Hide original PaperMod footer */
+.archive-entries {
+    margin: 0;
+    padding: 0;
+}
+
+.archive-entry {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0;
+    padding: 4px 0;
+    text-align: left;
+}
+
+.archive-date {
+    flex: 0 0 43px;
+    color: var(--secondary);
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+}
+
+.archive-entry a {
+    text-decoration: none;
+}
+
+.archive-entry a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+/* Hide original PaperMod credits */
 .footer .footer-credits {
     display: none;
 }
 
-/* Custom one-line footer */
+/* Footer */
+.footer {
+    text-align: center;
+    line-height: 1.6;
+    font-size: 22px !important;
+}
+
+.footer span {
+    display: block;
+}
+
+/* Custom footer */
 .custom-footer {
     text-align: center;
     padding: 8px 0;
 }
+
+
+/* =========================================
+   12. QR CODE
+========================================= */
 
 .qr-code {
     margin-top: 40px;
@@ -276,93 +360,52 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     padding: 10px 0;
 }
 
-/* Homepage featured first post metadata */
-.first-entry .entry-footer {
-    font-size: 1.2rem !important;
-    line-height: 1.6;
-}
 
-/* Homepage regular post metadata */
-.post-entry .entry-footer {
-    font-size: 1.2rem !important;
-    line-height: 1.6;
-}
+/* =========================================
+   13. RESPONSIVE / MOBILE
+========================================= */
 
-/* Single post metadata */
-.post-single .post-meta {
-    font-size: 1.2rem !important;
-    line-height: 1.6;
-}
+@media screen and (max-width: 768px) {
 
-/* Section page metadata */
-.page-header .post-meta {
-    font-size: 1.2rem !important;
-    line-height: 1.6;
-}
+    /* Navigation */
+    .logo a {
+        font-size: 22px !important;
+    }
 
-/* Archives */
-.archive-month {
-    display: block;
-    width: 100%;
-    margin: 0 0 30px;
-    clear: both;
-}
+    #menu a {
+        font-size: 16px !important;
+    }
 
-.archive-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    width: 100%;
-}
+    .breadcrumbs,
+    .breadcrumbs a,
+    .breadcrumbs span {
+        font-size: 14px !important;
+    }
 
-.archive-header h2 {
-    margin: 0;
-    font-size: 22px;
-}
+    /* Headings */
+    h1, .post-title {
+        font-size: 32px !important;
+    }
 
-.archive-header span {
-    color: var(--secondary);
-    font-size: 15px;
-}
+    h2 {
+        font-size: 27px !important;
+    }
 
-.archive-month hr {
-    display: block;
-    width: 100%;
-    margin: 10px 0;
-    border: 0;
-    border-top: 1px solid var(--border);
-}
+    h3 {
+        font-size: 23px !important;
+    }
 
-.archive-entries {
-    display: block;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    clear: both;
-}
+    /* Article content */
+    .post-content,
+    .entry-content,
+    .post-content p,
+    .post-content li,
+    .entry-content p {
+        font-size: 18px !important;
+    }
 
-.archive-entry {
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-    width: 100%;
-    margin: 0;
-    padding: 4px 0;
-    clear: both;
-    text-align: left;
-}
-
-.archive-date {
-    flex: 0 0 43px;
-    color: var(--secondary);
-    font-size: 15px;
-    font-variant-numeric: tabular-nums;
-}
-
-.archive-entry a {
-    text-decoration: none;
-}
-
-.archive-entry a:hover {
-    text-decoration: underline;
+    /* Cover image */
+    .post-single .entry-cover img {
+        height: 280px;
+    }
 }
