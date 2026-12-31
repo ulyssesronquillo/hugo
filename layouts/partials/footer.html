@@ -161,8 +161,8 @@
 /* Custom hamburger navigation */
 (function () {
     function initHamburger() {
-        const nav = document.querySelector(".nav");
         const menu = document.getElementById("menu");
+        const nav = menu ? menu.parentElement : null;
 
         if (!nav || !menu) {
             console.error("Hamburger: navigation or menu not found.", {
