@@ -290,8 +290,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     line-height: 1.6;
 }
 
-/* Section pages such as content/posts/_index.md */
-.page-header .post-meta {
-    font-size: 1.2rem !important;
+.first-entry .post-meta {
+    font-size: 1.1rem !important;
     line-height: 1.6;
 }
