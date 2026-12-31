@@ -315,7 +315,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 .archive-date {
     flex: 0 0 43px;
     color: var(--secondary);
-    font-size: 15px;
+    font-size: 18px;
     font-variant-numeric: tabular-nums;
 }
 
@@ -333,10 +333,6 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 
 .archive-entry {
     font-size: 22px;
-}
-
-.archive-date {
-    font-size: 18px;
 }
 
 
