@@ -158,26 +158,30 @@
 {{- end }}
 
 <script>
-    /* Custom hamburger navigation */
-    document.addEventListener("DOMContentLoaded", function () {
-        const menu = document.getElementById("menu");
+/* Custom hamburger navigation */
+(function () {
+    function initHamburger() {
         const nav = document.querySelector(".nav");
+        const menu = document.getElementById("menu");
 
-        if (!menu || !nav) return;
+        if (!nav || !menu) {
+            console.error("Hamburger: navigation or menu not found.", {
+                nav: nav,
+                menu: menu
+            });
+            return;
+        }
+
+        if (document.getElementById("hamburger-menu")) return;
 
         const button = document.createElement("button");
-
         button.id = "hamburger-menu";
         button.type = "button";
         button.setAttribute("aria-label", "Open navigation menu");
         button.setAttribute("aria-expanded", "false");
         button.setAttribute("aria-controls", "menu");
 
-        button.innerHTML = `
-            <span></span>
-            <span></span>
-            <span></span>
-        `;
+        button.innerHTML = "<span></span><span></span><span></span>";
 
         nav.insertBefore(button, menu);
 
@@ -188,12 +192,11 @@
         }
 
         button.addEventListener("click", function () {
-            const isOpen = nav.classList.toggle("uly-menu-open");
-
-            button.setAttribute("aria-expanded", isOpen);
+            const open = nav.classList.toggle("uly-menu-open");
+            button.setAttribute("aria-expanded", open);
             button.setAttribute(
                 "aria-label",
-                isOpen ? "Close navigation menu" : "Open navigation menu"
+                open ? "Close navigation menu" : "Open navigation menu"
             );
         });
 
@@ -208,5 +211,14 @@
         document.addEventListener("keydown", function (event) {
             if (event.key === "Escape") closeMenu();
         });
-    });
+
+        console.log("Hamburger menu initialized.");
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initHamburger);
+    } else {
+        initHamburger();
+    }
+})();
 </script>
