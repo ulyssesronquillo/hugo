@@ -275,3 +275,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 .article-qr-title {
     padding: 10px 0;
 }
+
+.post-meta {
+    font-size: 1rem;
+}
