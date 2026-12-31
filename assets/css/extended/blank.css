@@ -306,16 +306,17 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     display: flex;
     justify-content: flex-start;
     align-items: baseline;
+    gap: 20px;
     width: 100%;
     margin: 0;
-    padding: 4px 0;
+    padding: 5px 0;
     text-align: left;
 }
 
 .archive-date {
-    flex: 0 0 43px;
+    flex: 0 0 55px;
     color: var(--secondary);
-    font-size: 18px;
+    font-size: 16px;
     font-variant-numeric: tabular-nums;
 }
 
