@@ -439,13 +439,30 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 }
 
 
-/* =========================================
-   14. HAMBURGER NAVIGATION
-========================================= */
+/* ========================================
+   Custom Hamburger Navigation
+   ======================================== */
 
-/* Header positioning */
-.nav {
-    position: relative;
+/* Navigation container */
+#menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    flex-direction: column;
+    width: 240px;
+    padding: 12px;
+    margin: 0;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+/* Show menu when parent is open */
+#menu-parent.uly-menu-open #menu {
+    display: flex !important;
 }
 
 /* Hamburger button */
@@ -458,82 +475,44 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     height: 42px;
     padding: 9px;
     margin-left: auto;
-    border: 0;
     background: transparent;
+    border: none;
     cursor: pointer;
 }
 
-/* Hamburger lines */
+/* Hamburger bars */
 #hamburger-menu span {
     display: block;
     width: 24px;
     height: 2px;
     background: var(--primary);
-    border-radius: 2px;
     transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-/* Animate into X */
-.uly-menu-open #hamburger-menu span:first-child {
+/* Animate hamburger into X */
+#hamburger-menu[aria-expanded="true"] span:first-child {
     transform: translateY(8px) rotate(45deg);
 }
 
-.uly-menu-open #hamburger-menu span:nth-child(2) {
+#hamburger-menu[aria-expanded="true"] span:nth-child(2) {
     opacity: 0;
 }
 
-.uly-menu-open #hamburger-menu span:last-child {
+#hamburger-menu[aria-expanded="true"] span:last-child {
     transform: translateY(-8px) rotate(-45deg);
 }
 
-/* Dropdown menu */
-.nav #menu {
-    display: none !important;
-    position: absolute;
-    top: 100%;
-    right: 0;
-    z-index: 1000;
-    flex-direction: column;
-    width: 240px;
-    margin: 10px 0 0;
-    padding: 10px 0;
-    background: var(--entry);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
-}
-
-/* Show menu */
-.nav.uly-menu-open #menu {
-    display: flex !important;
-}
-
 /* Menu items */
-.nav #menu li {
-    display: block;
+#menu li {
     width: 100%;
-    margin: 0;
 }
 
-.nav #menu a {
+#menu a {
     display: block;
-    padding: 10px 20px;
-    font-size: 22px !important;
-    color: var(--primary);
-    text-decoration: none !important;
+    padding: 10px;
 }
 
-.nav #menu a:hover {
-    color: var(--link-hover-color);
-    background: var(--code-bg);
-}
-
-/* Remove default active menu background */
-.nav #menu .active {
-    font-weight: 600;
-}
-
-/* Keep menu above page content */
+/* Keep header above page content */
 .header {
     position: relative;
     z-index: 100;
