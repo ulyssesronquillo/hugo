@@ -437,3 +437,104 @@ h4 a:hover, h5 a:hover, h6 a:hover,
         height: 280px;
     }
 }
+
+
+/* =========================================
+   14. HAMBURGER NAVIGATION
+========================================= */
+
+/* Header positioning */
+.nav {
+    position: relative;
+}
+
+/* Hamburger button */
+#hamburger-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    margin-left: auto;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* Hamburger lines */
+#hamburger-menu span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 2px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Animate into X */
+.uly-menu-open #hamburger-menu span:first-child {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.uly-menu-open #hamburger-menu span:nth-child(2) {
+    opacity: 0;
+}
+
+.uly-menu-open #hamburger-menu span:last-child {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Dropdown menu */
+.nav #menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1000;
+    flex-direction: column;
+    width: 240px;
+    margin: 10px 0 0;
+    padding: 10px 0;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Show menu */
+.nav.uly-menu-open #menu {
+    display: flex !important;
+}
+
+/* Menu items */
+.nav #menu li {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.nav #menu a {
+    display: block;
+    padding: 10px 20px;
+    font-size: 22px !important;
+    color: var(--primary);
+    text-decoration: none !important;
+}
+
+.nav #menu a:hover {
+    color: var(--link-hover-color);
+    background: var(--code-bg);
+}
+
+/* Remove default active menu background */
+.nav #menu .active {
+    font-weight: 600;
+}
+
+/* Keep menu above page content */
+.header {
+    position: relative;
+    z-index: 100;
+}

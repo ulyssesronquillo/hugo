@@ -156,3 +156,57 @@
     });
 </script>
 {{- end }}
+
+<script>
+    /* Custom hamburger navigation */
+    document.addEventListener("DOMContentLoaded", function () {
+        const menu = document.getElementById("menu");
+        const nav = document.querySelector(".nav");
+
+        if (!menu || !nav) return;
+
+        const button = document.createElement("button");
+
+        button.id = "hamburger-menu";
+        button.type = "button";
+        button.setAttribute("aria-label", "Open navigation menu");
+        button.setAttribute("aria-expanded", "false");
+        button.setAttribute("aria-controls", "menu");
+
+        button.innerHTML = `
+            <span></span>
+            <span></span>
+            <span></span>
+        `;
+
+        nav.insertBefore(button, menu);
+
+        function closeMenu() {
+            nav.classList.remove("uly-menu-open");
+            button.setAttribute("aria-expanded", "false");
+            button.setAttribute("aria-label", "Open navigation menu");
+        }
+
+        button.addEventListener("click", function () {
+            const isOpen = nav.classList.toggle("uly-menu-open");
+
+            button.setAttribute("aria-expanded", isOpen);
+            button.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+        });
+
+        menu.addEventListener("click", function (event) {
+            if (event.target.closest("a")) closeMenu();
+        });
+
+        document.addEventListener("click", function (event) {
+            if (!nav.contains(event.target)) closeMenu();
+        });
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") closeMenu();
+        });
+    });
+</script>
