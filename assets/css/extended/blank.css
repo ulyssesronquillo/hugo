@@ -302,7 +302,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 
 /* Archives */
 .archive-month {
-    margin: 0 0 30px;
+    margin-bottom: 30px;
 }
 
 .archive-header {
@@ -317,8 +317,8 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 }
 
 .archive-header span {
-    font-size: 15px;
     color: var(--secondary);
+    font-size: 15px;
 }
 
 .archive-month hr {
@@ -327,23 +327,31 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     border-top: 1px solid var(--border);
 }
 
-.archive-list {
-    list-style: none !important;
+.archive-entries {
     margin: 0 !important;
     padding: 0 !important;
 }
 
-.archive-list li {
-    list-style: none !important;
+.archive-entry {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
     margin: 0 !important;
     padding: 4px 0 !important;
     text-indent: 0 !important;
 }
 
 .archive-date {
-    display: inline-block;
-    width: 55px;
+    flex: 0 0 43px;
     color: var(--secondary);
     font-size: 15px;
     font-variant-numeric: tabular-nums;
+}
+
+.archive-entry a {
+    text-decoration: none;
+}
+
+.archive-entry a:hover {
+    text-decoration: underline;
 }
