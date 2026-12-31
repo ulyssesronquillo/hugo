@@ -152,7 +152,7 @@ a:focus {
 
 /* Underline article links only on hover (optional) */
 .post-content a:hover {
-    text-decoration: underline;
+    text-decoration: none;
     text-underline-offset: 3px;
 }
 
@@ -323,7 +323,7 @@ a:focus {
 }
 
 .archive-entry a:hover {
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 
