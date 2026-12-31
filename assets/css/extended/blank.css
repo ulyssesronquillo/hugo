@@ -331,6 +331,14 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     text-decoration: none;
 }
 
+.archive-entry {
+    font-size: 20px;
+}
+
+.archive-date {
+    font-size: 16px;
+}
+
 
 /* =========================================
    11. FOOTER
