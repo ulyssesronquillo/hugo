@@ -1,28 +1,29 @@
 {{ define "main" }}
 <header class="page-header">
-    <h1>{{ .Title }}</h1>
+    <h1>Archives</h1>
 </header>
 
-{{- $pages := where site.RegularPages "Type" "posts" }}
-{{- range ($pages.GroupByDate "2006") }}
-    {{- range .Pages.GroupByDate "January" }}
-        <div class="archive-month">
-            <div class="archive-header">
-                <h2>{{ .Key }} {{ $.Key }}</h2>
-                <span>{{ len .Pages }} posts</span>
-            </div>
+{{ $pages := where site.RegularPages "Type" "posts" }}
 
-            <hr>
+{{ range $pages.GroupByDate "January 2006" }}
+<div class="archive-month">
 
-            <ul class="archive-list">
-                {{- range .Pages }}
-                <li>
-                    <span class="archive-date">{{ .Date.Format "01/02" }}</span>
-                    <a href="{{ .Permalink }}">{{ .Title }}</a>
-                </li>
-                {{- end }}
-            </ul>
+    <div class="archive-heading">
+        <h2>{{ .Key }}</h2>
+        <span>{{ len .Pages }} posts</span>
+    </div>
+
+    <hr>
+
+    <div class="archive-entries">
+        {{ range .Pages }}
+        <div class="archive-entry">
+            <span class="archive-date">{{ .Date.Format "01/02" }}</span>
+            <a href="{{ .Permalink }}">{{ .Title }}</a>
         </div>
-    {{- end }}
-{{- end }}
+        {{ end }}
+    </div>
+
+</div>
+{{ end }}
 {{ end }}
