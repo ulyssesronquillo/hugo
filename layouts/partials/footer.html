@@ -157,23 +157,28 @@
 </script>
 {{- end }}
 
+
 <script>
 /* Custom hamburger navigation */
 (function () {
     function initHamburger() {
         const menu = document.getElementById("menu");
-        const nav = menu ? menu.parentElement : null;
-        const isOpen = nav.classList.toggle("uly-menu-open");
 
-        if (!nav || !menu) {
-            console.error("Hamburger: navigation or menu not found.", {
-                nav: nav,
-                menu: menu
-            });
+        if (!menu) {
+            console.error("Hamburger: #menu not found.");
+            return;
+        }
+
+        const nav = menu.parentElement;
+
+        if (!nav) {
+            console.error("Hamburger: menu parent not found.");
             return;
         }
 
         if (document.getElementById("hamburger-menu")) return;
+
+        nav.style.position = "relative";
 
         const button = document.createElement("button");
         button.id = "hamburger-menu";
@@ -187,13 +192,14 @@
         nav.insertBefore(button, menu);
 
         function closeMenu() {
-            nav.classList.remove("uly-menu-open");
+            menu.classList.remove("uly-menu-open");
             button.setAttribute("aria-expanded", "false");
             button.setAttribute("aria-label", "Open navigation menu");
         }
 
         button.addEventListener("click", function () {
-            const open = nav.classList.toggle("uly-menu-open");
+            const open = menu.classList.toggle("uly-menu-open");
+
             button.setAttribute("aria-expanded", open);
             button.setAttribute(
                 "aria-label",

@@ -465,6 +465,57 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     display: flex !important;
 }
 
+
+/* ========================================
+   CUSTOM HAMBURGER NAVIGATION
+======================================== */
+
+/* Menu dropdown */
+#menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    flex-direction: column;
+    width: 240px;
+    padding: 12px;
+    margin: 0;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+}
+
+/* Open menu */
+#menu.uly-menu-open {
+    display: flex !important;
+}
+
+/* Menu list items */
+#menu li {
+    display: block !important;
+    width: 100%;
+    list-style: none;
+}
+
+/* Menu links */
+#menu a {
+    display: block !important;
+    padding: 12px;
+    font-size: 22px !important;
+    color: var(--primary) !important;
+    text-decoration: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Hover */
+#menu a:hover {
+    color: var(--link-hover-color) !important;
+    background: var(--code-bg);
+}
+
 /* Hamburger button */
 #hamburger-menu {
     display: flex;
@@ -478,9 +529,10 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     background: transparent;
     border: none;
     cursor: pointer;
+    z-index: 10000;
 }
 
-/* Hamburger bars */
+/* Three bars */
 #hamburger-menu span {
     display: block;
     width: 24px;
@@ -502,98 +554,15 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     transform: translateY(-8px) rotate(-45deg);
 }
 
-/* Menu items */
-#menu li {
-    width: 100%;
-}
-
-#menu a {
-    display: block;
-    padding: 10px;
-}
-
-/* Keep header above page content */
+/* Header layering */
 .header {
     position: relative;
     z-index: 100;
 }
 
-/* Hamburger dropdown visibility */
-#menu {
-    display: none !important;
-    position: absolute;
-    top: 100%;
-    right: 0;
-    flex-direction: column;
-    width: 240px;
-    padding: 12px;
-    margin: 0;
-    background: var(--entry);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    z-index: 9999;
-}
-
-/* Show dropdown when parent is open */
-#menu.uly-menu-open,
-body:has(#menu-parent.uly-menu-open) #menu {
-    display: flex !important;
-}
-
-/* Visible menu links */
-#menu li {
-    display: block !important;
-    list-style: none;
-    width: 100%;
-}
-
-#menu a {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    padding: 12px;
-    color: var(--primary) !important;
-    text-decoration: none !important;
-}
-
-#menu a:hover {
-    color: var(--secondary) !important;
-    background: var(--code-bg);
-}
-
-/* Hamburger dropdown */
-#menu {
-    display: none !important;
-    position: absolute;
-    top: 100%;
-    right: 0;
-    flex-direction: column;
-    width: 240px;
-    padding: 12px;
-    margin: 0;
-    background: var(--entry);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    z-index: 9999;
-}
-
-/* Show dropdown when parent is open */
-#menu.parent-open {
-    display: flex !important;
-}
-
-/* Visible menu links */
-#menu li {
-    display: block !important;
-    width: 100%;
-}
-
-#menu a {
-    display: block !important;
-    padding: 12px;
-    color: var(--primary) !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+/* Mobile menu font */
+@media screen and (max-width: 768px) {
+    #menu a {
+        font-size: 18px !important;
+    }
 }
