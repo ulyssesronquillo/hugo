@@ -1,5 +1,8 @@
 ---
 title: About
+hidemeta: true
+comments: false
+showBreadCrumbs: false
 ---
 ### about
 
