@@ -478,7 +478,7 @@ h4 a:hover, h5 a:hover, h6 a:hover,
     right: 0;
     flex-direction: column;
     width: 240px;
-    padding: 12px;
+    padding: 4px;
     margin: 0;
     background: var(--entry);
     border: 1px solid var(--border);
