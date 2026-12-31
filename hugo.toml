@@ -15,6 +15,7 @@ enableRobotsTXT = true
   ShowCodeCopyButtons = true
   ShowWordCount = true
   disableThemeToggle = false
+  description = "uly.me is the personal website of Ulysses Ronquillo, featuring articles, technology, photography, travel, and personal interests."
 
 [permalinks]
   posts = "/posts/:slug/"
