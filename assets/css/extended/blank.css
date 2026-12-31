@@ -280,18 +280,18 @@ h4 a:hover, h5 a:hover, h6 a:hover,
 .post-entry .entry-footer,
 .post-entry .entry-footer .post-meta,
 .post-entry .entry-footer span {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
 
 /* Single article pages */
 .post-single .post-meta {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
 
 /* Section pages such as content/posts/_index.md */
 .page-header .post-meta {
-    font-size: 1.1rem !important;
+    font-size: 1.2rem !important;
     line-height: 1.6;
 }
