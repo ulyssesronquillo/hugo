@@ -5,14 +5,14 @@ draft: false
 ---
 Chicken adobo is one of the most popular and beloved dishes in Filipino cuisine. It is chicken slowly simmered in a flavorful mixture of soy sauce, vinegar, garlic, bay leaves, and black pepper until tender and infused with a rich, savory, tangy flavor.
 
-What makes it special?
+## What makes it special?
 
 - Soy sauce gives it a deep, salty, savory flavor.
 - Vinegar provides its characteristic tanginess.
 - Garlic adds a strong, aromatic flavor.
 - Bay leaves and black peppercorns provide warmth and fragrance.
 - Slow simmering makes the chicken tender while allowing the sauce to develop.
-Unlike many Filipino dishes, traditional adobo doesn't require complicated ingredients or elaborate preparation.
+- Unlike many Filipino dishes, traditional adobo doesn't require complicated ingredients or elaborate preparation.
 
 ## A little history
 
