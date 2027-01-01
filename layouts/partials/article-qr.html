@@ -1,9 +1,5 @@
-<div class="article-qr">
-    <div class="article-qr-title">Scan to read: "{{ .Title }}"</div>
-    <img
-        src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data={{ .Permalink | urlquery }}"
-        alt="QR code linking to {{ .Title }}"
-        width="130"
-        height="130"
-        loading="lazy">
-</div>
+<a href="{{ printf "%s?url=%s&title=%s" ("qr/" | absURL) (.Permalink | urlquery) (.Title | urlquery) }}"
+   target="_blank"
+   rel="noopener noreferrer">
+    Scan to read: {{ .Title }}
+</a>
