@@ -3,7 +3,7 @@ title: Honey-Lime Taco Coleslaw
 date: 2026-12-14
 draft: false
 ---
-A fresh, crunchy, slightly sweet and tangy slaw that's perfect for fish tacos, shrimp tacos, carne asada, or pulled pork tacos.
+A fresh, crunchy, slightly sweet and tangy slaw that's perfect for chicken or carne asada tacos.
 
 Prep time: 15 minutes
 
@@ -36,4 +36,4 @@ Tips for the best flavor
 - More crunch: Add the dressing just before serving.
 - Milder onion flavor: Soak sliced red onions in cold water for 5–10 minutes, then drain.
 
-My recommendation: Keep the honey subtle. You want the lime to lead, with just enough sweetness to balance the acidity. This makes an excellent topping for fish or shrimp tacos.
+My recommendation: Keep the honey subtle. You want the lime to lead, with just enough sweetness to balance the acidity. This makes an excellent topping for tacos.
