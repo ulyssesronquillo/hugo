@@ -4,7 +4,6 @@
         onclick="event.preventDefault(); navigator.clipboard.writeText(this.href);">
         Copy link
     </a>
-    </a>
     <span>·</span>
     <a href="{{ "qr/" | absURL }}?url={{ .Permalink | urlquery }}&title={{ .Title | urlquery }}">
         QR code
