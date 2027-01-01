@@ -1,11 +1,57 @@
 <div class="article-share">
     <span>Share this article</span>
-    <a href="https://uly.me{{ .RelPermalink }}"
-        onclick="event.preventDefault(); navigator.clipboard.writeText(this.href);">
+
+    <a href="#"
+       onclick="copyArticleLink(event, 'https://uly.me{{ .RelPermalink }}')">
         Copy link
     </a>
+
     <span>·</span>
+
     <a href="{{ "qr/" | absURL }}?url={{ .Permalink | urlquery }}&title={{ .Title | urlquery }}">
         QR code
     </a>
+
+    <span id="copy-status"></span>
 </div>
+
+<script>
+function copyArticleLink(event, url) {
+    event.preventDefault();
+
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url)
+            .then(() => showCopyStatus("Copied!"))
+            .catch(() => fallbackCopy(url));
+    } else {
+        fallbackCopy(url);
+    }
+}
+
+function fallbackCopy(url) {
+    const input = document.createElement("textarea");
+    input.value = url;
+    input.style.position = "fixed";
+    input.style.opacity = "0";
+    document.body.appendChild(input);
+    input.select();
+
+    try {
+        document.execCommand("copy");
+        showCopyStatus("Copied!");
+    } catch (error) {
+        showCopyStatus("Copy failed");
+    }
+
+    input.remove();
+}
+
+function showCopyStatus(message) {
+    const status = document.getElementById("copy-status");
+    status.textContent = message;
+
+    setTimeout(() => {
+        status.textContent = "";
+    }, 2000);
+}
+</script>
