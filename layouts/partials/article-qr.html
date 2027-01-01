@@ -1,5 +1,5 @@
-<a href="{{ printf "%s?url=%s&title=%s" ("qr/" | absURL) (.Permalink | urlquery) (.Title | urlquery) }}"
+<a href="{{ "qr/" | absURL }}?url={{ .Permalink | urlquery }}&title={{ .Title | urlquery }}"
    target="_blank"
    rel="noopener noreferrer">
-    Scan to read: {{ .Title }}
+    View QR Code
 </a>
