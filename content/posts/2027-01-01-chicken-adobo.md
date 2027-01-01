@@ -26,7 +26,7 @@ Serving
 
 - 2 green onion or scallions sliced for garnish
 
-## Instructions
+# Instructions
 
 1. **Marinate the chicken.** Combine the chicken and all marinade ingredients in a zip-top bag or container. Mix well to coat the chicken.
 2. Marinate for at least 1 hour, preferably overnight in the refrigerator for deeper flavor.
