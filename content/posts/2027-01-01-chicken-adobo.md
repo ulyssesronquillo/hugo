@@ -20,7 +20,7 @@ Adobo comes from the Spanish word adobar, meaning to marinate or season. However
 
 There are many regional variations throughout the Philippines. Some are soupy, some are dry, and others have a thick, caramelized sauce.
 
-My favorite way to enjoy chicken adobo: tender chicken with a rich, dark, slightly sweet and tangy glaze, served over steaming white rice. It's Filipino comfort food at its best.
+A favorite way to enjoy chicken adobo: tender chicken with a rich, dark, slightly sweet and tangy glaze, served over steaming white rice. It's Filipino comfort food at its best.
 
 # Ingredients
 
@@ -64,4 +64,4 @@ Serving
 15. Serve hot over steamed white rice, spooning extra adobo sauce over the chicken and rice.
 16. Add sliced green onions or scallions as garnish.
 
-**My tip:** Don't rush the final sauce reduction. That thick, dark, sweet-and-tangy glaze is what makes this version of chicken adobo especially delicious.
+**Tip:** Don't rush the final sauce reduction. That thick, dark, sweet-and-tangy glaze is what makes this version of chicken adobo especially delicious.
