@@ -1,7 +1,9 @@
 <div class="article-share">
     <span>Share this article</span>
-    <a href="{{ .Permalink }}" onclick="event.preventDefault(); navigator.clipboard.writeText(this.href);">
+    <a href="https://uly.me{{ .RelPermalink }}"
+        onclick="event.preventDefault(); navigator.clipboard.writeText(this.href);">
         Copy link
+    </a>
     </a>
     <span>·</span>
     <a href="{{ "qr/" | absURL }}?url={{ .Permalink | urlquery }}&title={{ .Title | urlquery }}">
